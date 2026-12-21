@@ -1,10 +1,10 @@
 {
   "name": "uno-whatsapp-bot",
   "version": "1.0.0",
-  "description": "Bot permainan UNO",
+  "description": "UNO WhatsApp Bot",
   "main": "index.js",
+  "type": "commonjs",
   "scripts": {
     "start": "node index.js"
-  },
-  "dependencies": {}
+  }
 }
